@@ -212,6 +212,8 @@ A Linear Regression model was developed using Scikit-learn to predict individual
 - Trained the Linear Regression model using Scikit-learn.
 - Evaluated predictions using MAE, MSE, RMSE, and R².
 
+![](IMAGE/Actual_Predicted_Sales.jpg)
+
 ### Model Performance
 
 | Evaluation Metric | Result |
