@@ -154,9 +154,9 @@ Calculated the following metrics:
 - December generated the highest monthly revenue at **$4.61 million**.
 - January recorded the lowest monthly revenue at **$1.82 million**.
 
-![](image/Monthly_Revenue_2019.jpg)
+![](IMAGE/Monthly_Revenue_2019.jpg)
 
-![](image/Month-over-Month_Revenue_Growth.jpg)
+![](IMAGE/Month-over-Month_Revenue_Growth.jpg)
 
 ### 2. Product Performance
 - MacBook Pro Laptop was the highest revenue-generating product, contributing **$8.03 million**.
@@ -164,37 +164,37 @@ Calculated the following metrics:
 - The top five products accounted for approximately **65.89%** of total revenue.
 - AAA Batteries (4-pack) had the highest sales volume, with **30,986 units sold**.
 
-[](image/top_5_products_2019.jpg)
+![](IMAGE/top_5_products_2019.jpg)
 
 ### 3. Geographic Performance
 - San Francisco led all cities with approximately **$8.25 million** in revenue.
 - Los Angeles ranked second at **$5.45 million**.
 - San Francisco generated the highest monthly revenue among the nine cities throughout the year.
 
-[](image/monthly_Revenue_by_City.jpg)
+![](IMAGE/monthly_Revenue_by_City.jpg)
 
 ### 4. Hourly Sales Trends
 - 7 PM recorded the highest hourly revenue at approximately **$2.41 million**.
 - The highest order volume also occurred at 7 PM, with **12,377 orders**.
 - Sales activity was generally stronger between 11 AM and 8 PM.
 
-[](image/hourly_revenue.jpg)
+![](IMAGE/hourly_revenue.jpg)
 
-[](image/Number_of_Orders_per_Hour.jpg)
+![](IMAGE/Number_of_Orders_per_Hour.jpg)
 
 ### 5. Purchasing Behavior
 - iPhone and Lightning Charging Cable appeared together in **1,011 orders**.
 - Google Phone and USB-C Charging Cable appeared together in **997 orders**.
 - These combinations suggest opportunities for product bundles and cross-selling.
 
-[](image/Product_Quantity_Sold_vs_Average_Price.jpg)
+![](IMAGE/Product_Quantity_Sold_vs_Average_Price.jpg)
 
 ### 6. Day-of-Week Performance
 - Tuesday recorded the highest revenue at approximately **$5.09 million**.
 - Thursday recorded the lowest revenue at approximately **$4.83 million**.
 - Revenue remained relatively consistent throughout the week.
 
-[](image/daily_revenue.jpg)
+![](IMAGE/daily_revenue.jpg)
 
 ## Machine Learning: Linear Regression
 
