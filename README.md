@@ -1,57 +1,271 @@
-# Sales_data
 
-This project investigate the sales of electronics in the market for the years 2019 and 2020. In this data I try to get insight of type of electronic sold during these years and revenue, also examining factors to increase revenue such as the best month for sale, the best city, the best time for advertisements and also the products that are often sold together determining the revenue of the sales. 
 
-## Libraries
+# **2019 E-Commerce Sales Analysis with Python**
 
-Pandas 
+## Project Overview
 
-Seaborn
+This project analyzes 2019 electronics sales data using Python to uncover sales trends, evaluate product performance, and understand customer purchasing behavior.
 
-Matplotlib
+The analysis combines 12 monthly sales datasets containing approximately 186,850 original records. After data cleaning and preparation, 185,686 records remained for analysis.
 
-scipy.stats 
+The project explores revenue performance across products, cities, months, days of the week, and hours of the day. It also examines frequently purchased product combinations and applies machine learning models to predict individual transaction sales.
 
-Numpy 
+The goal is to transform raw sales data into meaningful business insights that can support inventory planning, marketing strategies, product bundling, and business decision-making.
 
-statsmodels.api
+## Objectives
 
-sklearn.preprocessing
+The primary objectives of this project were to:
 
-sklearn.model_selection
+1. **Analyze overall sales performance:** Calculate key performance indicators (KPIs), including total revenue, total units sold, total orders, and average order value.
 
-sklearn.linear_model
+2. **Evaluate product performance:** Identify the highest and lowest revenue-generating products and compare product revenue with sales volume.
 
-sklearn.tree
+3. **Analyze geographical performance:** Determine which cities generate the highest revenue and identify differences in purchasing patterns across locations.
 
-os
+4. **Identify sales trends:** Examine monthly, daily, and hourly sales patterns to understand changes in customer purchasing activity.
 
-Tableau
+5. **Explore customer purchasing behavior:** Identify products frequently purchased.
 
-## Methodology
-To start I cleaned the data using Python functions and libraries, then dropped all  null values and changed some of the data types and created new columns from the existing columns for more analysis. Furthermore, usI used the new dataframe to perform EDA, CDA and also linear regression and a decision tree. Lastly, I created a tableau dashboord of the sales data. 
-## Visuals & Results
+6. **Apply machine learning:** Develop and evaluate regression models to predict individual transaction sales using product, city, month, and hour.
 
-![](image/Best_Month_for_Sales.jpg)
+## Dataset Description
 
-![](image/2Best_Month_for_Sales.jpg)
+The dataset consists of 12 monthly CSV files containing electronics sales transactions from January through December 2019.
 
-The bar graph and lineplot above display December as the best month for sales, with a sales revenue of $4613443.34 and this is understandable because many of the holidays are during October to December that is also why October and November have  a big sale. 
+The original dataset contained approximately 186,850 records and six columns. After removing missing values, duplicate records, and repeated header rows, 185,686 records remained for analysis. More columns were also created for analysis. 
 
-![](image/Best_city_for_Sales.jpg)
-![](image/2Best_city_for_Sales.jpg)
+### Data Source
 
-In this bar graph and lineplot as illustrated the two cities of CA, Los Angeles and San Francisco are the best cities for electronic sales. This could be due to the fact that California is the nation's largest manufacturing state. Also, electronics is California's largest industrial sector, and it is home to top companies such as Tesla. 
+The dataset was obtained from a publicly available electronics sales dataset and organized into 12 monthly CSV files for analysis.
 
-![](image/order_by_hour.jpg)
+## Tools and Technologies
 
-This lineplot shows the quantity of orders by hours and as shown 11 am and 7 pm are the hours in which people tend to order the most and this could be because at 11 am most people are awake or at lunch and at 7 pm most people are at home from work, there these hours are best for advertisement. 
+The following tools and libraries were used throughout the project:
 
-![](image/Product_ordered_price.jpg)
+| Tool / Technology | Purpose |
+|---|---|
+| Python | programming language for data analysis |
+| Pandas | Data cleaning, manipulation, and aggregation |
+| NumPy | Numerical operations and calculations |
+| Matplotlib | Data visualization and chart creation |
+| Seaborn | Statistical visualizations and exploratory data analysis |
+| Scikit-learn | Machine learning model development and evaluation |
+| Jupyter Notebook | Interactive analysis and documentation |
+| Visual Studio Code | Development environment |
+| Tableau | Interactive dashboard for reporting |
 
-The bar graph and line bar compare the most ordered product to its price, and despite being the most ordered items, the AAA batteries cost the least out of the products displayed. 
+## Data Cleaning and Preparation
 
-# Next Action
-further action that can be taken to better this project, could be to examine which state has the most orders per hour, also I could look for more data to add to do further examination and analysis. 
-## Tableau 
-https://public.tableau.com/app/profile/thierno.barry8424/viz/ElectronicSales_16927830576570/Dashboard1 
+Before conducting the analysis, the 12 monthly CSV files were combined into a single dataset and cleaned using Pandas.
+
+The following data preparation steps were performed:
+
+1. **Data Import and Consolidation**
+   - Imported all 12 monthly CSV files.
+   - Combined the files into one DataFrame using Pandas `concat()`.
+
+2. **Missing Value Handling**
+   - Identified missing values across the dataset.
+   - Removed 545 records containing missing values.
+
+3. **Duplicate Removal**
+   - Identified and removed 618 duplicate records.
+
+4. **Repeated Header Removal**
+   - Identified and removed one repeated header row that appeared within the dataset.
+
+5. **Data Type Conversion**
+   - Converted `Quantity Ordered` to an integer data type.
+   - Converted `Price Each` to a floating-point data type.
+   - Converted `Order Date` to a datetime data type.
+
+6. **Feature Engineering**
+   - Created a `Sales` column by multiplying quantity ordered by price per unit.
+   - Extracted `Month`, `Year`, and `Hour` from the order date.
+   - Extracted `City` from the purchase address.
+   - Created a `Day_of_Week` column to support weekly sales analysis.
+
+#### Final Dataset
+Final records | 185,686 |
+Final columns after featured engineering | 11 |
+
+The final dataset contained no missing values or duplicate records and was ready for exploratory data analysis.
+
+## Exploratory Data Analysis (EDA)
+
+After cleaning and preparing the dataset, Exploratory Data Analysis (EDA) was performed to identify sales trends, evaluate product performance, and understand purchasing behavior.
+
+The following areas were explored:
+
+### 1. Key Performance Indicators (KPIs)
+
+Calculated the following metrics:
+
+- Total Revenue: $34,465,537.94
+- Total Units Sold: 208,812
+- Total Orders: 178,437
+- Average Order: $193.15
+- Average Selling Price: $165.06
+
+### 2. Monthly Sales Analysis
+
+- Analyzed revenue performance across all 12 months.
+- Identified December as the highest revenue-generating month.
+- Examined month-over-month revenue changes.
+- Identified significant increases and decreases in monthly sales.
+
+### 3. Product Performance Analysis
+
+- Identified the highest revenue-generating products.
+- Compared product revenue with units sold.
+- Analyzed monthly product performance.
+- Examined product performance across different cities.
+
+### 4. Geographical Sales Analysis
+
+- Compared revenue across nine cities.
+- Identified San Francisco as the highest revenue-generating city.
+- Examined monthly revenue performance by city.
+- Compared product revenue and sales volume across locations.
+
+### 5. Hourly Sales Analysis
+
+- Analyzed revenue and order volume by hour.
+- Identified 7 PM as the highest revenue-generating hour.
+- Examined average order value across different hours.
+
+### 6. Day-of-Week Analysis
+
+- Compared revenue across all seven days.
+- Identified Tuesday as the highest revenue-generating day.
+- Examined differences between weekday and weekend sales.
+
+### 7. Statistical Analysis
+
+- Calculated descriptive statistics for transaction-level sales.
+- Examined the distribution of sales using histograms.
+- Examined relationships between numerical variables using correlation analysis and a correlation heatmap.
+- Used a Q-Q plot to evaluate the distribution of sales against a theoretical normal distribution.
+
+## Key Findings and Visualizations
+
+### 1. Revenue Performance
+- Total revenue reached **$34.47 million** across the dataset.
+- December generated the highest monthly revenue at **$4.61 million**.
+- January recorded the lowest monthly revenue at **$1.82 million**.
+
+![](image/Monthly_Revenue_2019.jpg)
+
+![](image/Month-over-Month_Revenue_Growth.jpg)
+
+### 2. Product Performance
+- MacBook Pro Laptop was the highest revenue-generating product, contributing **$8.03 million**.
+- iPhone generated **$4.79 million**, followed by ThinkPad Laptop at **$4.13 million**.
+- The top five products accounted for approximately **65.89%** of total revenue.
+- AAA Batteries (4-pack) had the highest sales volume, with **30,986 units sold**.
+
+[](image/top_5_products_2019.jpg)
+
+### 3. Geographic Performance
+- San Francisco led all cities with approximately **$8.25 million** in revenue.
+- Los Angeles ranked second at **$5.45 million**.
+- San Francisco generated the highest monthly revenue among the nine cities throughout the year.
+
+[](image/monthly_Revenue_by_City.jpg)
+
+### 4. Hourly Sales Trends
+- 7 PM recorded the highest hourly revenue at approximately **$2.41 million**.
+- The highest order volume also occurred at 7 PM, with **12,377 orders**.
+- Sales activity was generally stronger between 11 AM and 8 PM.
+
+[](image/hourly_revenue.jpg)
+
+[](image/Number_of_Orders_per_Hour.jpg)
+
+### 5. Purchasing Behavior
+- iPhone and Lightning Charging Cable appeared together in **1,011 orders**.
+- Google Phone and USB-C Charging Cable appeared together in **997 orders**.
+- These combinations suggest opportunities for product bundles and cross-selling.
+
+[](image/Product_Quantity_Sold_vs_Average_Price.jpg)
+
+### 6. Day-of-Week Performance
+- Tuesday recorded the highest revenue at approximately **$5.09 million**.
+- Thursday recorded the lowest revenue at approximately **$4.83 million**.
+- Revenue remained relatively consistent throughout the week.
+
+[](image/daily_revenue.jpg)
+
+## Machine Learning: Linear Regression
+
+A Linear Regression model was developed using Scikit-learn to predict individual transaction sales based on four input features:
+
+- Product
+- City
+- Month
+- Hour
+
+### Model Development
+- Selected Product, City, Month, and Hour as independent variables.
+- Used one-hot encoding to convert categorical variables into numerical features.
+- Split the dataset into 80% training data and 20% testing data.
+- Trained the Linear Regression model using Scikit-learn.
+- Evaluated predictions using MAE, MSE, RMSE, and R².
+
+### Model Performance
+
+| Evaluation Metric | Result |
+|---|---:|
+| Mean Absolute Error (MAE) | $1.94 |
+| Mean Squared Error (MSE) | 153.35 |
+| Root Mean Squared Error (RMSE) | $12.38 |
+| R² Score | 0.9986 |
+
+### Model Interpretation
+
+The model achieved an R² score of approximately 0.9986 on the test dataset, indicating that it explained approximately 99.86% of the variation in transaction sales within this evaluation.
+
+The MAE of $1.94 indicates that the model's predictions differed from actual transaction sales by approximately $1.94 on average.
+
+### Limitations
+
+- The model predicts individual transaction sales rather than future monthly or daily revenue.
+
+## Recommendations
+
+Based on the exploratory data analysis and findings, the following recommendations could help improve business performance:
+
+### 1. Optimize Inventory Management
+Prioritize inventory planning for high revenue products such as MacBook Pro Laptops, iPhones, and ThinkPad Laptops. Maintain sufficient stock of frequently purchased accessories, particularly batteries and charging cables.
+
+### 2. Develop Product Bundles
+Use purchasing patterns to create complementary product bundles. For example:
+- iPhone + Lightning Charging Cable
+- Google Phone + USB-C Charging Cable
+- iPhone + Wired Headphones
+
+These combinations could encourage cross-selling and increase revenue per order.
+
+### 3. Prepare for Seasonal Demand
+December generated the highest monthly revenue. Businesses should consider preparing inventory, staffing, and promotional campaigns ahead of the holiday season.
+
+### 4. Align Staffing with Customer Activity
+Sales and order activity were strongest during the afternoon and evening, particularly around 7 PM. Staffing and customer support resources could be adjusted to accommodate these busier periods.
+
+### 5. Strengthen Geographic Strategies
+San Francisco generated the highest revenue among the cities analyzed. Businesses could investigate successful strategies in this market and evaluate opportunities to improve performance in lower-revenue cities.
+
+## Limitations and Future Improvements
+
+Although this project provides useful insights into sales performance and purchasing behavior, there are several limitations and opportunities for improvement.
+
+### Limitations
+
+1. **Limited Time Period:** The dataset contains sales records from 2019 only. The findings may not reflect current market conditions or purchasing behavior.
+
+2. **Limited Customer Information:** The dataset does not include customer demographics, customer profiles, or detailed purchasing histories, limiting customer segmentation and behavioral analysis.
+
+### Future Improvements
+
+- Analyze sales data from additional years to identify long-term trends and seasonal patterns.
+- Develop customer segmentation if customer-level data becomes available.
