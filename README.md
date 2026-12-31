@@ -11,7 +11,7 @@
 5. [Data Cleaning and Preparation](#data-cleaning-and-preparation)
 6. [Exploratory Data Analysis](#exploratory-data-analysis)
 7. [Key Findings and Visualizations](#key-findings-and-visualizations)
-9. [Machine Learning_Linear_Regreation](#machine-learning-linear-regreation)
+9. [Machine Learning_Linear_Regression](#machine-learning-linear-regression)
 10. [Recommendations](#Recommendations)
 
 ## Project Overview
@@ -208,7 +208,7 @@ Calculated the following metrics:
 
 ![](IMAGE/daily_revenue.jpg)
 
-## Machine Learning: Linear Regression
+## Machine Learning Linear Regression
 
 A Linear Regression model was developed using Scikit-learn to predict individual transaction sales based on four input features:
 
