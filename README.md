@@ -88,7 +88,7 @@ The following data preparation steps were performed:
 
 5. **Data Type Conversion**
    - Converted `Quantity Ordered` to an integer data type.
-   - Converted `Price Each` to a floating-point data type.
+   - Converted `Price Each` to a float data type.
    - Converted `Order Date` to a datetime data type.
 
 6. **Feature Engineering**
@@ -96,10 +96,6 @@ The following data preparation steps were performed:
    - Extracted `Month`, `Year`, and `Hour` from the order date.
    - Extracted `City` from the purchase address.
    - Created a `Day_of_Week` column to support weekly sales analysis.
-
-#### Final Dataset
-Final records | 185,686 |
-Final columns after featured engineering | 11 |
 
 The final dataset contained no missing values or duplicate records and was ready for exploratory data analysis.
 
