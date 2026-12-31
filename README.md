@@ -2,6 +2,18 @@
 
 # **2019 E-Commerce Sales Analysis with Python**
 
+## Table of Contents
+
+1. [Project Overview](#project-overview)
+2. [Objectives](#Objectives)
+3. [Dataset Description](#dataset-description)
+4. [Tools and Technologies](#tools-and-technologies)
+5. [Data Cleaning and Preparation](#data-cleaning-and-preparation)
+6. [Exploratory Data Analysis](#exploratory-data-analysis)
+7. [Key Findings and Visualizations](#key-findings-and-visualizations)
+9. [Machine Learning_Linear_Regreation](#machine-learning-linear-regreation)
+10. [Recommendations](#Recommendations)
+
 ## Project Overview
 
 This project analyzes 2019 electronics sales data using Python to uncover sales trends, evaluate product performance, and understand customer purchasing behavior.
